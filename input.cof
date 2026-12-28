@@ -1,0 +1,11 @@
+mbtn_right script-binding uosc/menu
+# script-binding uosc/open-file      #! Open file
+# script-binding uosc/playlist       #! Playlist
+# script-binding uosc/subtitles      #! Subtitles
+# script-binding uosc/load-subtitles #! Load subtitle file
+# script-binding uosc/audio          #! Audio tracks
+# set hwdec auto-safe                #! Decoder > Auto
+# set hwdec nvdec                    #! Decoder > NVDEC (NVIDIA)
+# set hwdec vaapi                    #! Decoder > VA-API (Intel/AMD)
+# set hwdec vulkan                   #! Decoder > Vulkan
+# set hwdec no                       #! Decoder > Software
